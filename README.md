@@ -1,10 +1,10 @@
 # 🔨 Desktop Destroyer - Advanced Edition
 
-A nostalgic recreation of the classic Desktop Destroyer game from the 2000s, built with modern web technologies. Destroy your virtual desktop with 9 unique and satisfying tools!
+I just "Vibe-coded" this project, just for testing how Kiro IDE works. Just a fun project......
+A nostalgic recreation of the classic Windows Desktop Destroyer game from the 2000s, built with modern web technologies. Destroy your virtual desktop with 9 unique and satisfying tools!
 
-## 🎮 [Play Now](https://yourusername.github.io/desktop-destroyer)
+## 🎮 [Play Now](https://tsk-krish.github.io/desktop-destroyer)
 
-![Desktop Destroyer Preview](preview.png)
 
 ## ✨ Features
 
@@ -33,13 +33,13 @@ A nostalgic recreation of the classic Desktop Destroyer game from the 2000s, bui
 
 ### Play Online
 
-Simply visit the [live demo](https://yourusername.github.io/desktop-destroyer) and start destroying!
+Simply visit the [live demo](https://tsk-krish.github.io/desktop-destroyer) and start destroying!
 
 ### Run Locally
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/desktop-destroyer.git
+git clone https://github.com/TSK-KRISH/desktop-destroyer.git
 cd desktop-destroyer
 ```
 
@@ -116,7 +116,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 🙏 Acknowledgments
 
-- Inspired by the classic Desktop Destroyer game from the 2000s
+- Inspired by the classic Windows Desktop Destroyer game from the 2000s
 - Built with nostalgia and modern web technologies
 
 ## 🐛 Known Issues
