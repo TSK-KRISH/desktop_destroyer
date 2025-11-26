@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop Destroyer - Advanced Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toolbar">
+        <div class="tool-title">Desktop Destroyer</div>
+        <button class="tool-btn active" data-tool="hammer" title="Hammer">🔨</button>
+        <button class="tool-btn" data-tool="chainsaw" title="Chainsaw">🪚</button>
+        <button class="tool-btn" data-tool="gun" title="Machine Gun">🔫</button>
+        <button class="tool-btn" data-tool="flamethrower" title="Flame Thrower">🔥</button>
+        <button class="tool-btn" data-tool="termites" title="Termites">🐛</button>
+        <button class="tool-btn" data-tool="stamp" title="Stamp">📌</button>
+        <button class="tool-btn" data-tool="spray" title="Spray Paint">🎨</button>
+        <button class="tool-btn" data-tool="lightning" title="Lightning">⚡</button>
+        <button class="tool-btn" data-tool="eraser" title="Eraser">🧽</button>
+        <button class="reset-btn" id="resetBtn">🔄 Reset</button>
+    </div>
+
+    <div id="desktop">
+        <div class="window" style="left: 100px; top: 100px;" data-health="100">
+            <div class="window-title">My Computer</div>
+            <div class="window-content">💻</div>
+        </div>
+        <div class="window" style="left: 400px; top: 150px;" data-health="100"></div>
+            <div class="window-title">Documents</div>
+            <div class="window-content">📁</div>
+        </div>
+        <div class="window" style="left: 700px; top: 200px;" data-health="100">
+            <div class="window-title">Internet Explorer</div>
+            <div class="window-content">🌐</div>
+        </div>
+        <div class="window" style="left: 200px; top: 350px;" data-health="100">
+            <div class="window-title">Notepad</div>
+            <div class="window-content">📝</div>
+        </div>
+        <div class="window" style="left: 550px; top: 400px;" data-health="100">
+            <div class="window-title">Calculator</div>
+            <div class="window-content">🔢</div>
+        </div>
+        <div class="icon" style="left: 50px; top: 50px;" data-health="100">
+            <div class="icon-img">🗑️</div>
+            <div class="icon-label">Recycle Bin</div>
+        </div>
+        <div class="icon" style="left: 50px; top: 150px;" data-health="100">
+            <div class="icon-img">📄</div>
+            <div class="icon-label">Document</div>
+        </div>
+        <div class="icon" style="left: 50px; top: 250px;" data-health="100">
+            <div class="icon-img">🎵</div>
+            <div class="icon-label">Music</div>
+        </div>
+        <div class="icon" style="left: 50px; top: 350px;" data-health="100">
+            <div class="icon-img">🖼️</div>
+            <div class="icon-label">Pictures</div>
+        </div>
+        <div class="icon" style="left: 50px; top: 450px;" data-health="100">
+            <div class="icon-img">🎮</div>
+            <div class="icon-label">Games</div>
+        </div>
+    </div>
+
+    <canvas id="effectsCanvas"></canvas>
+    <canvas id="damageCanvas"></canvas>
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
