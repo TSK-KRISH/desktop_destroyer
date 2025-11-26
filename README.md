@@ -3,7 +3,7 @@
 I just "Vibe-coded" this project, just for testing how Kiro IDE works. Just a fun project......
 A nostalgic recreation of the classic Windows Desktop Destroyer game from the 2000s, built with modern web technologies. Destroy your virtual desktop with 9 unique and satisfying tools!
 
-## 🎮 [Play Now](https://tsk-krish.github.io/desktop-destroyer)
+## 🎮 [Play Now]([https://tsk-krish.github.io/desktop-destroyer](https://tsk-krish.github.io/desktop_destroyer/))
 
 
 ## ✨ Features
